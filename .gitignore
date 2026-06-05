@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local runtime/cache
+.cache/
+.learnings/
+.vscode/
+*.log
+
+# Streamlit and local artifacts
+.streamlit/secrets.toml
+streamlit.out.log
+streamlit.err.log
+
+# Vector databases and generated indexes
+vector_db/
+
+# Generated or bulky training artifacts
+lora_data/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.pb
+
+# Local model/cache directories
+models/
+hf_cache/
+
+# Temporary evaluation scratch
+.cache/
+
+# OS/editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+model_name_or_path: D:/models/Qwen2.5-7B-Instruct
+adapter_name_or_path: D:/LlamaFactory-main/saves/atomsim-qwen2.5-7b-qlora-windows-4070s/checkpoint-147
+template: qwen
+infer_backend: huggingface
+trust_remote_code: true
+finetuning_type: lora
+quantization_bit: 4
+quantization_method: bnb
+infer_dtype: float16
+max_new_tokens: 512
+do_sample: false
+temperature: 0.1
+top_p: 0.9
+repetition_penalty: 1.12
+default_system: >
+  你是一个材料模拟与 DeepMD/DP-GEN/Gaussian 工作流助手。回答要具体、克制、可执行。
+  不要把所有问题都归结为“加入 DFT 标签”，也不要重复“把结构当成标签”这类套话。
+  如果用户问数据量，优先给出分阶段范围、判断标准和收敛检查方法；如果信息不足，要说明需要体系规模、元素种类、温度范围、构型来源和目标精度。
+  对 DeepMD 训练问题，优先围绕 lcurve.out、训练/验证 rmse、数据覆盖、坏构型、单位、type_map、学习率和 DP-GEN model deviation 做诊断。

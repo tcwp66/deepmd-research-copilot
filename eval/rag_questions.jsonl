@@ -1,0 +1,40 @@
+{"id":"q001","category":"DeepMD","question":"DeepMD force loss does not decrease. What should I check first?","expected_terms":["rmse_f_trn","rmse_f_val","learning rate","data quality"]}
+{"id":"q002","category":"DeepMD","question":"How do I judge whether lcurve.out indicates convergence?","expected_terms":["lcurve.out","force RMSE","energy RMSE","validation"]}
+{"id":"q003","category":"DeepMD","question":"Why can validation force error be much higher than training force error?","expected_terms":["distribution gap","overfitting","validation","coverage"]}
+{"id":"q004","category":"DeepMD","question":"What does a high rmse_f_val but low rmse_f_trn imply?","expected_terms":["overfitting","train validation","coverage"]}
+{"id":"q005","category":"DeepMD","question":"Which DeepMD input.json fields affect training stability most?","expected_terms":["rcut","learning rate","batch size","numb_steps"]}
+{"id":"q006","category":"DeepMD","question":"How should I choose training steps for a first DeepMD smoke test?","expected_terms":["numb_steps","lcurve","smoke test"]}
+{"id":"q007","category":"DeepMD","question":"What is the purpose of using 300K and 800K ADMP systems in validation data?","expected_terms":["temperature","generalization","validation"]}
+{"id":"q008","category":"DeepMD","question":"How can bad structures in the dataset affect DeepMD training?","expected_terms":["high force","bad contact","outlier"]}
+{"id":"q009","category":"DeepMD","question":"Why is force RMSE usually more important than energy RMSE in force-field training?","expected_terms":["force","MD","dynamics"]}
+{"id":"q010","category":"DeepMD","question":"For CdSe/CdS core-shell quantum dots, what environments should the training set cover?","expected_terms":["core","shell","interface","ligand","surface"]}
+{"id":"q011","category":"DP-GEN","question":"What does candidate=0 and failed=100 percent mean in DP-GEN?","expected_terms":["candidate","failed","f_trust_hi","exploration"]}
+{"id":"q012","category":"DP-GEN","question":"How do f_trust_lo and f_trust_hi classify model_devi.out frames?","expected_terms":["accurate","candidate","failed","max_devi_f"]}
+{"id":"q013","category":"DP-GEN","question":"When should I increase f_trust_hi in a DP-GEN run?","expected_terms":["failed","model deviation","trust"]}
+{"id":"q014","category":"DP-GEN","question":"Why can the first few model deviation frames be extremely high?","expected_terms":["initial structure","equilibration","model_devi_skip"]}
+{"id":"q015","category":"DP-GEN","question":"What does model_devi_skip do?","expected_terms":["skip","initial","equilibration"]}
+{"id":"q016","category":"DP-GEN","question":"How should I interpret max_devi_f distribution?","expected_terms":["distribution","candidate","failed","accurate"]}
+{"id":"q017","category":"DP-GEN","question":"What should I inspect when DP-GEN reports too many unsuccessfully terminated jobs?","expected_terms":["Gaussian","FP","failed jobs","walltime"]}
+{"id":"q018","category":"DP-GEN","question":"Why does no valid Gaussian data appear after FP labeling?","expected_terms":["normal termination","Gaussian","dpdata"]}
+{"id":"q019","category":"DP-GEN","question":"How do I decide whether active learning has stalled?","expected_terms":["candidate","accurate","failed","iterations"]}
+{"id":"q020","category":"DP-GEN","question":"What is the relation between model_devi.out and FP candidate selection?","expected_terms":["max_devi_f","candidate","FP"]}
+{"id":"q021","category":"Gaussian","question":"How do I know whether a Gaussian log finished normally?","expected_terms":["Normal termination","SCF Done"]}
+{"id":"q022","category":"Gaussian","question":"What does missing Normal termination mean for a training dataset?","expected_terms":["failed","do not trust","SCF"]}
+{"id":"q023","category":"Gaussian","question":"How do I extract final SCF energy from a Gaussian log?","expected_terms":["SCF Done","energy"]}
+{"id":"q024","category":"Gaussian","question":"What should I check if Gaussian optimization did not complete?","expected_terms":["Maximum Force","RMS Force","restart"]}
+{"id":"q025","category":"Gaussian","question":"Why should failed Gaussian outputs be filtered before DeepMD training?","expected_terms":["bad labels","normal termination","data quality"]}
+{"id":"q026","category":"DataGeneration","question":"Why use local clusters instead of full-frame DFT for contact-fix data?","expected_terms":["cluster","DFT cost","contact"]}
+{"id":"q027","category":"DataGeneration","question":"What risks are introduced by cutting local clusters from a large trajectory?","expected_terms":["boundary","chemistry","isolated"]}
+{"id":"q028","category":"DataGeneration","question":"How should direct DFT safe samples be filtered?","expected_terms":["fmax","geometry","bad contact"]}
+{"id":"q029","category":"Strain","question":"Why are machine-learning force fields useful for CdSe/CdS core-shell quantum dots?","expected_terms":["large system","DFT cost","strain"]}
+{"id":"q030","category":"Strain","question":"What should be validated before trusting strain analysis from a DeepMD model?","expected_terms":["test","stability","force field"]}
+{"id":"q031","category":"RAG","question":"Why is RAG useful for a DeepMD training assistant?","expected_terms":["retrieval","source","knowledge base"]}
+{"id":"q032","category":"RAG","question":"Why should answers include citations in this project?","expected_terms":["source","citation","traceability"]}
+{"id":"q033","category":"RAG","question":"What is a bad case in retrieval evaluation?","expected_terms":["irrelevant","missing","top-k"]}
+{"id":"q034","category":"RAG","question":"How can chunk size affect retrieval quality?","expected_terms":["chunk","context","retrieval"]}
+{"id":"q035","category":"Optimization","question":"How can a high-force abnormal frame damage DeepMD training?","expected_terms":["force","outlier","training"]}
+{"id":"q036","category":"Optimization","question":"What should I do when force loss plateaus at a high value?","expected_terms":["learning rate","data","coverage"]}
+{"id":"q037","category":"DeepMD","question":"How should I compare several DeepMD training runs?","expected_terms":["lcurve","validation","rmse"]}
+{"id":"q038","category":"DP-GEN","question":"Why can more initial data improve DP-GEN candidate selection?","expected_terms":["coverage","candidate","failed"]}
+{"id":"q039","category":"Gaussian","question":"What Gaussian signals should a parser extract for workflow diagnosis?","expected_terms":["SCF Done","Normal termination","force"]}
+{"id":"q040","category":"DeepMD","question":"What should a beginner report when asking for help with DeepMD convergence?","expected_terms":["lcurve.out","input.json","training data","validation"]}

@@ -1,0 +1,29 @@
+{
+  "model": {
+    "descriptor": {
+      "type": "se_e2_a",
+      "rcut": 3.5,
+      "neuron": [25, 50, 100]
+    },
+    "fitting_net": {
+      "neuron": [120, 120, 120]
+    }
+  },
+  "learning_rate": {
+    "type": "exp",
+    "start_lr": 0.01,
+    "stop_lr": 1e-6,
+    "decay_steps": 500
+  },
+  "loss": {
+    "start_pref_f": 1000,
+    "limit_pref_f": 1
+  },
+  "training": {
+    "numb_steps": 5000,
+    "batch_size": "auto",
+    "training_data": {
+      "systems": ["data/core_shell_smoke"]
+    }
+  }
+}

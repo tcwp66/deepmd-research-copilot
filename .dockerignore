@@ -1,0 +1,9 @@
+.cache/
+.learnings/
+__pycache__/
+*.pyc
+*.log
+vector_db/chroma/*.lock
+lora_data/
+lora_config/
+sft_data/

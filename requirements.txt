@@ -1,0 +1,13 @@
+chromadb
+fastapi
+httpx
+openai
+pandas
+plotly
+pypdf
+pydantic
+python-multipart
+sentence-transformers
+streamlit
+tqdm
+uvicorn

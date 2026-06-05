@@ -1,0 +1,150 @@
+{"id":"eval_deepmd_lcurve_cols","category":"DeepMD","question":"lcurve.out 里的 rmse_f_val 和 rmse_f_trn 分别代表什么？"}
+{"id":"eval_deepmd_force_gap","category":"DeepMD","question":"DeepMD 训练中 rmse_f_val 明显高于 rmse_f_trn，应该怎么诊断？"}
+{"id":"eval_deepmd_rcut","category":"DeepMD","question":"rcut=4.0 的力误差比 rcut=6.0 高很多，说明什么？"}
+{"id":"eval_freeze_test","category":"DeepMD","question":"训练完成后为什么要先 dp freeze，再 dp test？"}
+{"id":"eval_model_deviation","category":"DP-GEN","question":"DP-GEN 中 max_devi_f 为什么可以用来筛选 candidate？"}
+{"id":"eval_candidate_zero_failed_high","category":"DP-GEN","question":"candidate=0 但 failed=100% 时，应该怎么调 DP-GEN？"}
+{"id":"eval_candidate_high","category":"DP-GEN","question":"system 002 candidate 7 in 11 63.64% 说明什么？"}
+{"id":"eval_no_valid_gaussian","category":"DP-GEN","question":"dpgen_run.log 里 no valid gaussian data for system 是什么意思？"}
+{"id":"eval_failed_tasks_100","category":"DP-GEN","question":"failed tasks: 21 in 21 100% 并报 find too many unsuccessfully terminated jobs，应该怎么排查？"}
+{"id":"eval_normal_termination","category":"Gaussian","question":"为什么没有 Normal termination 的 Gaussian 输出要被 DP-GEN 跳过？"}
+{"id":"eval_fmax_gate","category":"Gaussian","question":"FMAX_LIMIT 高力门控的作用是什么？"}
+{"id":"eval_min_dist","category":"Gaussian","question":"Gaussian FP 前为什么要检查最小原子间距 MIN_DIST？"}
+{"id":"eval_checkpoint_5_6","category":"DeepMD","question":"DeepMD 5.6 的 70w、80w、120w、160w 模型，应该根据哪些指标选择？"}
+{"id":"eval_lcurve_vs_dptest","category":"DeepMD","question":"为什么不能只看 lcurve.out，而要额外做独立 dp test？"}
+{"id":"eval_lr_low","category":"DeepMD","question":"lcurve.out 最后一列学习率已经到 3.5e-08，但验证力误差不降，下一步该怎么办？"}
+{"id":"eval_type_map","category":"DeepMD","question":"DeepMD input.json 的 type_map 顺序和训练数据不一致会造成什么问题？"}
+{"id":"eval_force_weight","category":"DeepMD","question":"start_pref_f=1000、limit_pref_f=1 为什么适合高力或接触修复数据？"}
+{"id":"eval_neuron_scan","category":"DeepMD","question":"网络从 25_50_100 增到 50_100_200 后训练误差和验证误差都下降，是否一定应该采用更大模型？"}
+{"id":"eval_threshold_hi","category":"DP-GEN","question":"把 model_devi_f_trust_hi 从 0.45 提到 1.0 会改变 candidate 和 failed 的分布吗？风险是什么？"}
+{"id":"eval_model_devi_skip","category":"DP-GEN","question":"model_devi_skip=100 的作用是什么，什么时候需要调大或调小？"}
+{"id":"eval_ratio_failed","category":"DP-GEN","question":"ratio_failed=0.95 或 0.98 是什么含义？它能不能解决 FP 失败？"}
+{"id":"eval_fp_task_max","category":"DP-GEN","question":"fp_task_max 从 10 增到 24 的收益和代价是什么？"}
+{"id":"eval_dpgen_convergence","category":"DP-GEN","question":"DP-GEN 早期 candidate 多、后期 candidate 少，是否可以认为已经收敛？还要看什么？"}
+{"id":"eval_slurm_timeout","category":"DP-GEN","question":"dpgen_run.log 中 Slurm check_status timeout 更像调度问题还是模型问题？应该怎么排查？"}
+{"id":"eval_scf_yqc","category":"Gaussian","question":"Gaussian route 中 scf=(yqc,maxcyc=512) 为什么比普通 SCF 更稳健？"}
+{"id":"eval_genecp","category":"Gaussian","question":"Cd/Se 用 LANL2DZ ECP、C/O/H 用 6-31G* 的 GenECP 设置需要注意什么？"}
+{"id":"eval_force_sign_unit","category":"Gaussian","question":"Gaussian fort.7 的力为什么要检查符号和 Hartree/Bohr 到 eV/A 的单位转换？"}
+{"id":"eval_gaussian_restart","category":"Gaussian","question":"Gaussian opt 任务没有 Normal termination，但保留了 chk 文件，应该如何 restart？"}
+{"id":"eval_contact_fix_dist","category":"Data Generation","question":"contact-fix 数据中 Cd-H 1.45/1.60/1.75 A 和 H-H 1.20/1.30/1.40 A 代表什么风险？"}
+{"id":"eval_local_cluster","category":"Data Generation","question":"大体系 contact-fix 为什么可以截取接触附近局部 cluster 做 DFT，而不是整帧计算？"}
+{"id":"eval_coreshell_cutoff","category":"Data Generation","question":"CD_O_CUTOFF=2.8 和 CD_ANION_CUTOFF=3.2 分别用于识别什么结构信息？"}
+{"id":"eval_strain_green_lagrange","category":"Strain","question":"为什么核壳量子点原子尺度应变分析更适合用 Green-Lagrange 张量？"}
+{"id":"eval_opt_ref","category":"Strain","question":"应变分析中 opt_ref.xyz 为什么必须和 opt.xyz 保持原子顺序一致？"}
+{"id":"eval_layer_split","category":"Strain","question":"layer_split 和 strain_analysis 在应变工作流中分别做什么？"}
+{"id":"eval_rag_category_filter","category":"RAG","question":"为什么 RAG 只按单一类别检索可能漏掉 DP-GEN 失败的真正原因？"}
+{"id":"eval_sft_from_logs","category":"LoRA","question":"把原始 dpgen_run.log 或 lcurve.out 转成 LoRA 数据时，为什么要写成诊断问答而不是复制日志？"}
+{"id":"eval_tool_rag_lora","category":"LoRA","question":"科研助手中工具调用、RAG 和 LoRA 分别负责什么？"}
+{"id":"eval_expand_deepmd_5p6_test_rank","category":"DeepMD","question":"看到“5.6/160w 的 Force RMSE=3.041688e-02，120w 为 3.364924e-02，80w 为 3.872203e-02”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_lcurve_gap_120w","category":"DeepMD","question":"看到“120w rmse_f_val=6.79e-02 但 rmse_f_trn=3.27e-02”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_lcurve_lr_floor","category":"DeepMD","question":"看到“lcurve.out 最后一列学习率已经降到 3.5e-08”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_rcut_scan","category":"DeepMD","question":"看到“rcut=4.0 验证力误差约 1.50e-01，rcut=6.0 约 8.72e-02，rcut=8.0 约 8.80e-02”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_neuron_scan","category":"DeepMD","question":"看到“neuron 25_50_100 到 50_100_200 后验证力误差从 8.72e-02 降到 7.92e-02”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_axis_scan","category":"DeepMD","question":"看到“axis_neuron=16 验证力误差 8.72e-02，axis_neuron=32 为 8.28e-02”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_type_map","category":"DeepMD","question":"看到“type_map 为 Cd, Se, S, O, C, H”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_force_weight","category":"DeepMD","question":"看到“start_pref_f=1000，limit_pref_f=1”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_freeze_order","category":"DeepMD","question":"看到“训练完成后需要 graph.pb 或 graph-compress.pb”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_split_risk","category":"DeepMD","question":"看到“每个 system 前 90% 做 train，后 10% 做 val”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_energy_force_balance","category":"DeepMD","question":"看到“Energy RMSE/Natoms 很低但 Force RMSE 偏高”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_compressed_test","category":"DeepMD","question":"看到“使用 graph-compress.pb 做 LAMMPS 或应变优化”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_sel_auto","category":"DeepMD","question":"看到“descriptor 使用 se_e2_a，sel=auto，rcut=6.0”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_train_steps","category":"DeepMD","question":"看到“训练步数从 80w、120w 增到 160w”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_md_unstable","category":"DeepMD","question":"看到“dp test 看起来不错，但短 MD 中温度飞升”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_units_force","category":"DeepMD","question":"看到“force loss 长期不降且 MD 力方向异常”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_prob_sys_size","category":"DeepMD","question":"看到“training_data 使用 batch_size=auto，auto_prob=prob_sys_size”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_deepmd_validation_systems","category":"DeepMD","question":"看到“validation_data 包含多个 300K 和 800K ADMP 系统”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_threshold_rule","category":"DP-GEN","question":"看到“max_devi_f <= lo 为 accurate，lo 到 hi 为 candidate，超过 hi 为 failed”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_hi_045","category":"DP-GEN","question":"看到“finetune 使用 f_trust_lo=0.12，f_trust_hi=0.45”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_hi_10_contact","category":"DP-GEN","question":"看到“contact-fix-moredata 使用 f_trust_hi=1.0”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_candidate_zero_failed_full","category":"DP-GEN","question":"看到“candidate=0，failed=100%”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_candidate_high_failed_high","category":"DP-GEN","question":"看到“candidate 接近 45%，failed 超过 50%”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_candidate_trend","category":"DP-GEN","question":"看到“早期 candidate=35/127/102，后期降到 7/14/12/18/3”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_ratio_failed","category":"DP-GEN","question":"看到“ratio_failed=0.95 或 0.98”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_dt_contact","category":"DP-GEN","question":"看到“普通 finetune dt=0.001 ps，contact-fix dt=0.00025 ps”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_skip","category":"DP-GEN","question":"看到“model_devi_skip=100 或 skip=20”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_fp_task_max","category":"DP-GEN","question":"看到“fp_task_max=10 或 24”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_failed_tasks_all","category":"DP-GEN","question":"看到“failed tasks: 21 in 21 100%”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_no_valid_gaussian","category":"DP-GEN","question":"看到“no valid gaussian data for system 007”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_skip_no_normal","category":"DP-GEN","question":"看到“skip gaussian output without normal termination”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_empty_system","category":"DP-GEN","question":"看到“empty LabeledSystem 或 _SKIPPED_EMPTY_SYSTEM”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_slurm_timeout","category":"DP-GEN","question":"看到“Slurm check_status timeout”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_contact_minimal","category":"DP-GEN","question":"看到“contact-fix-minimal iter0 candidate=0，failed=70”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_contact_moredata","category":"DP-GEN","question":"看到“moredata-fp24 iter0 candidate=21，failed=49”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_model_ensemble","category":"DP-GEN","question":"看到“使用 4 个初始模型做 model deviation”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_sys_specific","category":"DP-GEN","question":"看到“某个 system 长期 failed 很高”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_machine_threads","category":"DP-GEN","question":"看到“TF_FORCE_GPU_ALLOW_GROWTH=true 且线程数设为 1”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_lammps_devi","category":"DP-GEN","question":"看到“model_devi command 为 lmp -i input.lammps”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_accurate_many","category":"DP-GEN","question":"看到“大多数帧 accurate，candidate 很少，failed 也少”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_dpgen_all_failed_not_lora","category":"DP-GEN","question":"看到“DP-GEN 全部 failed 后询问是否该调 LoRA”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_normal_termination","category":"Gaussian","question":"看到“Gaussian 输出没有 Normal termination”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_scf_yqc","category":"Gaussian","question":"看到“route 使用 scf=(yqc,maxcyc=512)”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_walltime","category":"Gaussian","question":"看到“G16_WALL=160m 并出现 Aborted-by-walltime”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_fmax_gate","category":"Gaussian","question":"看到“FMAX_LIMIT=10.0 eV/A 并出现 Aborted-by-fmax-gate”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_min_dist","category":"Gaussian","question":"看到“MIN_DIST=0.95 A”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_fort7_sign","category":"Gaussian","question":"看到“wrapper 从 fort.7 读取梯度并取负号作为力”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_unit_factor","category":"Gaussian","question":"看到“Hartree/Bohr 到 eV/A 的换算系数为 27.2113862459/0.52917721092”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_restart_chk","category":"Gaussian","question":"看到“opt 失败但保留 chk 文件”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_genecp","category":"Gaussian","question":"看到“Cd/Se 使用 LANL2DZ ECP，C/O/H 使用 6-31G*”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_int_ultrafine","category":"Gaussian","question":"看到“route 包含 int=ultrafine nosymm”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_charge_spin","category":"Gaussian","question":"看到“SCF 失败且结构没有明显坏接触”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_scf_done","category":"Gaussian","question":"看到“log 中有 SCF Done 但没有 Normal termination”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_force_convergence","category":"Gaussian","question":"看到“优化日志中最大力或 RMS 力未达到收敛阈值”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_dpdata_parse","category":"Gaussian","question":"看到“dpdata.LabeledSystem(fmt='gaussian/log') 解析失败”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_exit_zero","category":"Gaussian","question":"看到“wrapper 在无 Normal termination 时 exit 0”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_gaussian_fmax_threshold_tune","category":"Gaussian","question":"看到“大量样本被 FMAX_LIMIT 拦截”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_datagen_collision","category":"Data Generation","question":"看到“COLLISION_THR=1.9”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_datagen_bridge_prob","category":"Data Generation","question":"看到“BRIDGE_PROB=0.3，BRIDGE_DIST_RANGE=(3.6,5.2)”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_datagen_cd_o_cutoff","category":"Data Generation","question":"看到“CD_O_CUTOFF=2.8”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_datagen_cd_anion_cutoff","category":"Data Generation","question":"看到“CD_ANION_CUTOFF=3.2”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_datagen_anion_coord","category":"Data Generation","question":"看到“MIN_ANION_COORD=3，MAX_SURFACE_CD_BONDS=2”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_datagen_atom_filter","category":"Data Generation","question":"看到“MIN_ATOMS=20，MAX_ATOMS=150”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_datagen_robust_xyz","category":"Data Generation","question":"看到“robust_read_xyz 用来处理 Fortran 头部原子数错乱”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_datagen_contact_dist","category":"Data Generation","question":"看到“Cd-H 1.45/1.60/1.75 A，H-H 1.20/1.30/1.40 A”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_datagen_local_cluster","category":"Data Generation","question":"看到“大轨迹中选 88 帧并截取 r7A local clusters”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_datagen_se_contact","category":"Data Generation","question":"看到“sys_configs 中出现 se_ligand_contact 和 se_se_collapse”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_datagen_passivated_success","category":"Data Generation","question":"看到“init_data_sys 包含 passivated_SUCCESS 训练集”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_datagen_formula_naming","category":"Data Generation","question":"看到“rename.py 用 Cd/Se/S/C/O/H 计数组成文件名”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_strain_qdff_goal","category":"Strain","question":"看到“QDFF 用于 CdSe/CdS 核壳量子点结构弛豫、MD 和应变分析”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_strain_green_lagrange","category":"Strain","question":"看到“使用 Green-Lagrange 应变张量”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_strain_2d_bond_angle","category":"Strain","question":"看到“键长畸变短程，键角协同重排更长程”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_strain_3d_projection","category":"Strain","question":"看到“三维应变投影到径向、极角切向和方位角切向”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_strain_opt_ref","category":"Strain","question":"看到“应变计算需要 opt_ref.xyz”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_strain_layer_split","category":"Strain","question":"看到“layer_split 先对 S/Se 阴离子分层”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_strain_analysis_fit","category":"Strain","question":"看到“strain_analysis 用最小二乘拟合局部变形梯度 F”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_strain_polar_decomp","category":"Strain","question":"看到“对 F 做极分解得到右伸长张量 U”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_strain_output_components","category":"Strain","question":"看到“输出 X Y Strain(%) Type Neighbors”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_strain_size_ratio","category":"Strain","question":"看到“核心直径与壳层厚度比约 1:1.3 到 1:1.7”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_strain_ligand_future","category":"Strain","question":"看到“未来可对远离结合位点的长链烷基做粗粒化”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_strain_ff_max_force","category":"Strain","question":"看到“批量优化脚本计算 max_force 后进入应变流程”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_rag_tool_lora_split","category":"RAG/LoRA","question":"看到“科研助手由 RAG、专用解析工具和 LoRA 共同组成”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_rag_category_filter","category":"RAG/LoRA","question":"看到“只按 DP-GEN 类别检索 failed tasks 问题”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_rag_log_to_sft","category":"RAG/LoRA","question":"看到“把 dpgen_run.log 转成 SFT 样本”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_rag_lcurve_to_sft","category":"RAG/LoRA","question":"看到“把 lcurve.out 最后一行转成问答”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_rag_eval_design","category":"RAG/LoRA","question":"看到“eval set 覆盖 DeepMD、DP-GEN、Gaussian、应变和工具调用”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_rag_auto_file_detect","category":"RAG/LoRA","question":"看到“新手上传文件但不知道是 Gaussian、lcurve 还是 dpgen log”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_rag_parser_chart","category":"RAG/LoRA","question":"看到“工具解析后自动生成图表”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_rag_lora_scope","category":"RAG/LoRA","question":"看到“想用 LoRA 让助手更懂 DP-GEN”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_rag_data_quality","category":"RAG/LoRA","question":"看到“SFT 数量达到 300 但很多答案泛泛而谈”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_rag_tool_failure","category":"RAG/LoRA","question":"看到“解析器解析失败但模型仍强行回答”时，应该如何判断原因并给出下一步建议？"}
+{"id":"eval_expand_risk_deepmd_5p6_test_rank","category":"DeepMD","question":"5.6/160w 的 Force RMSE=3.041688e-02，120w 为 3.364924e-02，80w 为 3.872203e-02 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_lcurve_gap_120w","category":"DeepMD","question":"120w rmse_f_val=6.79e-02 但 rmse_f_trn=3.27e-02 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_lcurve_lr_floor","category":"DeepMD","question":"lcurve.out 最后一列学习率已经降到 3.5e-08 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_rcut_scan","category":"DeepMD","question":"rcut=4.0 验证力误差约 1.50e-01，rcut=6.0 约 8.72e-02，rcut=8.0 约 8.80e-02 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_neuron_scan","category":"DeepMD","question":"neuron 25_50_100 到 50_100_200 后验证力误差从 8.72e-02 降到 7.92e-02 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_axis_scan","category":"DeepMD","question":"axis_neuron=16 验证力误差 8.72e-02，axis_neuron=32 为 8.28e-02 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_type_map","category":"DeepMD","question":"type_map 为 Cd, Se, S, O, C, H 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_force_weight","category":"DeepMD","question":"start_pref_f=1000，limit_pref_f=1 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_freeze_order","category":"DeepMD","question":"训练完成后需要 graph.pb 或 graph-compress.pb 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_split_risk","category":"DeepMD","question":"每个 system 前 90% 做 train，后 10% 做 val 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_energy_force_balance","category":"DeepMD","question":"Energy RMSE/Natoms 很低但 Force RMSE 偏高 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_compressed_test","category":"DeepMD","question":"使用 graph-compress.pb 做 LAMMPS 或应变优化 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_sel_auto","category":"DeepMD","question":"descriptor 使用 se_e2_a，sel=auto，rcut=6.0 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_train_steps","category":"DeepMD","question":"训练步数从 80w、120w 增到 160w 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_md_unstable","category":"DeepMD","question":"dp test 看起来不错，但短 MD 中温度飞升 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_units_force","category":"DeepMD","question":"force loss 长期不降且 MD 力方向异常 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_prob_sys_size","category":"DeepMD","question":"training_data 使用 batch_size=auto，auto_prob=prob_sys_size 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_deepmd_validation_systems","category":"DeepMD","question":"validation_data 包含多个 300K 和 800K ADMP 系统 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_dpgen_threshold_rule","category":"DP-GEN","question":"max_devi_f <= lo 为 accurate，lo 到 hi 为 candidate，超过 hi 为 failed 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_dpgen_hi_045","category":"DP-GEN","question":"finetune 使用 f_trust_lo=0.12，f_trust_hi=0.45 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_dpgen_hi_10_contact","category":"DP-GEN","question":"contact-fix-moredata 使用 f_trust_hi=1.0 是否代表严重问题？请说明排查顺序。"}
+{"id":"eval_expand_risk_dpgen_candidate_zero_failed_full","category":"DP-GEN","question":"candidate=0，failed=100% 是否代表严重问题？请说明排查顺序。"}

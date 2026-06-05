@@ -1,0 +1,12 @@
+### Merge LoRA adapter into a standalone model with LLaMA-Factory.
+
+model_name_or_path: Qwen/Qwen2.5-7B-Instruct
+adapter_name_or_path: saves/atomsim-qwen2.5-7b-qlora
+template: qwen
+finetuning_type: lora
+trust_remote_code: true
+
+export_dir: exports/atomsim-qwen2.5-7b-lora-merged
+export_size: 4
+export_device: cpu
+export_legacy_format: false
